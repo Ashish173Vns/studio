@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-learning",
+      "description": "A bright and inviting image of a person studying or a creative representation of language learning.",
+      "imageUrl": "https://images.unsplash.com/photo-1752920299210-0b727800ea50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWFybmluZyUyMGJvb2tzfGVufDB8fHx8MTc2MDc4NTg0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "learning books"
+    },
+    {
+      "id": "syntax",
+      "description": "An abstract image representing structure and rules.",
+      "imageUrl": "https://images.unsplash.com/photo-1664989793593-52371ff5af17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHN0cnVjdHVyZXxlbnwwfHx8fDE3NjA3NjY5NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract structure"
+    },
+    {
+      "id": "articles",
+      "description": "Image of text or a book, focusing on small words.",
+      "imageUrl": "https://images.unsplash.com/photo-1642057714794-22dc5f0f6323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxib29rJTIwdGV4dHxlbnwwfHx8fDE3NjA3ODU4NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book text"
+    },
+    {
+      "id": "noun",
+      "description": "An image showing various objects or people.",
+      "imageUrl": "https://images.unsplash.com/photo-1759910546772-73e4bb7fdadd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvYmplY3RzJTIwY29sbGVjdGlvbnxlbnwwfHx8fDE3NjA3ODU4NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "objects collection"
+    },
+    {
+      "id": "pronoun",
+      "description": "An abstract image representing people or stand-ins.",
+      "imageUrl": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHBlb3BsZXxlbnwwfHx8fDE3NjA3ODU4NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract people"
+    },
+    {
+      "id": "verb",
+      "description": "An image depicting action or movement.",
+      "imageUrl": "https://images.unsplash.com/photo-1697037991144-a2105188c724?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhY3Rpb24lMjBtb3ZlbWVudHxlbnwwfHx8fDE3NjA3ODU4NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "action movement"
+    },
+    {
+      "id": "adverb",
+      "description": "An abstract image showing modification or degree.",
+      "imageUrl": "https://images.unsplash.com/photo-1725612217977-61ef700eaccd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMHNwZWVkfGVufDB8fHx8MTc2MDc4NTg0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract speed"
+    },
+    {
+      "id": "conjunction",
+      "description": "An image of links in a chain or connecting paths.",
+      "imageUrl": "https://images.unsplash.com/photo-1719948397945-eb7fb043832d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGFpbiUyMGxpbmtzfGVufDB8fHx8MTc2MDc4NTg0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chain links"
+    },
+    {
+      "id": "preposition",
+      "description": "An image showing spatial relationships, like a cat on a box.",
+      "imageUrl": "https://images.unsplash.com/photo-1644075364816-35befed6ff35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvYmplY3QlMjBwb3NpdGlvbnxlbnwwfHx8fDE3NjA3ODU4NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "object position"
+    },
+    {
+      "id": "interjection",
+      "description": "An image of a comic book-style exclamation like 'Wow!'.",
+      "imageUrl": "https://picsum.photos/seed/interjection/400/300",
+      "imageHint": "comic exclamation"
+    }
+  ]
 }
