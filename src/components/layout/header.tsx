@@ -12,6 +12,7 @@ import { DarkModeToggle } from './dark-mode-toggle';
 const navLinks = [
   { href: '/lessons', label: 'Lessons' },
   { href: '/tools', label: 'Tools' },
+  { href: '/quiz', label: 'Quiz' },
 ];
 
 export function AppHeader() {
