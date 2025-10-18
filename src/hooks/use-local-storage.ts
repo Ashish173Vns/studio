@@ -3,24 +3,20 @@
 import { useState, useEffect, useCallback } from 'react';
 
 function useLocalStorage<T>(key: string, initialValue: T): [T, (value: T | ((val: T) => T)) => void] {
-  const [storedValue, setStoredValue] = useState<T>(initialValue);
-
-  useEffect(() => {
-    // This effect runs only on the client, after hydration
+  const [storedValue, setStoredValue] = useState<T>(() => {
+    // This function now runs only on the initial render on the client-side.
+    // It avoids running on the server where `window` is not defined.
+    if (typeof window === 'undefined') {
+      return initialValue;
+    }
     try {
       const item = window.localStorage.getItem(key);
-      if (item) {
-        setStoredValue(JSON.parse(item));
-      } else {
-        // If the item doesn't exist, set it with the initial value
-        window.localStorage.setItem(key, JSON.stringify(initialValue));
-      }
+      return item ? JSON.parse(item) : initialValue;
     } catch (error) {
       console.error(`Error reading localStorage key "${key}":`, error);
-      // Fallback to initialValue
-      setStoredValue(initialValue);
+      return initialValue;
     }
-  }, [key, initialValue]);
+  });
 
   const setValue = useCallback((value: T | ((val: T) => T)) => {
     try {
