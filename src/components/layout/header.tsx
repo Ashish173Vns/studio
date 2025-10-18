@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
+import { DarkModeToggle } from './dark-mode-toggle';
 
 const navLinks = [
   { href: '/lessons', label: 'Lessons' },
@@ -80,6 +81,7 @@ export function AppHeader() {
             <Feather className="mr-2 h-4 w-4" />
             Start Writing
           </Button>
+          <DarkModeToggle />
         </div>
       </div>
     </header>
